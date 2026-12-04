@@ -1,4 +1,20 @@
 {
+         "036": {
+            "title": "Jurassic Kitchen",
+            "image": "assets/036_1.webp",
+            "info": {
+                "season": 2,
+                "panels": 1,
+                "location": ["The Bakery"],
+                "previous": "035",
+                "next": null
+            },
+            "intro": "A dangerous scene is ongoing. A raptor is loose in the kitchen. Can the heroes escape?",
+            "characters": ["Waffle", "Bun", "Fluff", "Cake"],
+            "plot": "Fluff and Bun cosplaying as Dr. Alan Grant and Dr. Ellie Sattler are hiding in Mittens's storage basement while Waffle 'The Raptor' is looking for them. They escape into a hallway behind a closed door and state that they are finally safe, only for Cake (cosplaying as Dr. Ian Malcolm) to show them that Waffle already found a way..",
+            "notableObjects": [],
+            "behindTheScenes": "This is the original idea the artist had regarding the whole raptor saga with the characters and what they were slowly building towards with the previous episodes."
+        },
          "035": {
             "title": "Therapy",
             "image": "assets/035_1.webp",
@@ -7,7 +23,7 @@
                 "panels": 1,
                 "location": ["The Meadow"],
                 "previous": "034",
-                "next": null
+                "next": "036"
             },
             "intro": "Fluff meets Dr.Bun. Dino therapy is in session.",
             "characters": ["Waffle", "Bun", "Fluff"],
@@ -59,7 +75,7 @@
             },
             "intro": "Bun and Waffle have teamed up. Cake is certain that this will lead to no good.",
             "characters": ["Waffle", "Bun", "Fluff", "Cake"],
-            "plot": "Bun decided to team up with Waffle so they run off into fields. Cake has witnessed this new alliance and has reported it to Fluff who stated that those two are a deadly combo and must be stopped. The ongoing battle is shown where Bun and Waffle are creating bubble frenzy using leaf blower and bubble makaing rings while Cake and Fluff are trying to stop them with nets.",
+            "plot": "Bun decided to team up with Waffle so they run off into fields. Cake has witnessed this new alliance and has reported it to Fluff who stated that those two are a deadly combo and must be stopped. The ongoing battle is shown where Bun and Waffle are creating bubble frenzy using leaf blower and bubble making rings while Cake and Fluff are trying to stop them with nets.",
             "notableObjects": ["Bubble Maker Ring", "Leaf Blower"],
             "behindTheScenes": "This is the first episode to feature a team-up. Given the specific nature of two participating celestimals, teaming up always results in a specific effect."
         },
@@ -91,7 +107,7 @@
             },
             "intro": "Season 1 is over and it's time to talk about all things that have happened so far including all the things Celestimals wish to see in Season 2!",
             "characters": ["Waffle", "Bun", "Fluff", "Cake"],
-            "plot": "The gang is talking about all the fun things that have happened in the current season along all the things they wish to see yet. Though Cake has noticed the speach bubbles and decided to adjust some wording causing reality changes.",
+            "plot": "The gang is talking about all the fun things that have happened in the current season along all the things they wish to see yet. Though Cake has noticed the speech bubbles and decided to adjust some wording causing reality changes.",
             "notableObjects": [],
             "behindTheScenes": "This is the first time the fourth wall has been breached so far and has also revealed that Celestimals can alter their reality."
         },
@@ -505,7 +521,7 @@
             "previous": "003",
             "next": "005"
         },
-        "intro": "Fluff has decided that its important to study so she borrowed some cool sounding books from Scribes the librarian gnome. But Cake is not very keen on her academic endeavours at the moment.",
+        "intro": "Fluff has decided that it's important to study so she borrowed some cool sounding books from Scribes the librarian gnome. But Cake is not very keen on her academic endeavours at the moment.",
         "characters": ["Fluff", "Cake"],
         "plot": "Fluff decided that they must study because it's important for some reason. So she decides to check if Cake has finished studying. Cake, being a dreamer, has obviously wandered off in her thoughts about many things she likes to think about, which prompts Fluff to pull her out of it. Cake, of course, decides to use her trump card and behave like a kitten, which fails to phase Fluff. \n\nThis introduced a notable behavior by Cake, where she tends to avoid responsibility by acting cute. \n\nThe questionable selection of books is left as a mystery for the time being, with intent for clarification in a future season 2 episode.",
         "notableObjects": ["Dragons"],
@@ -539,7 +555,7 @@
         },
         "intro": "The messengers of fun are finally here! The valley is about to be much more interesting from now on with this trio around. Lots of hijinks and play ahead. Join them in the following episodes as they discover the world around them and have fun everywhere!",
         "characters": ["Fluff", "Bun", "Cake"],
-        "plot": "The episode depicts the iconic arival of titular Serafimz characters. They materialise in their eggs and pop out introducing themselves. A pun is played on Cake's name when she announces it, making Bun mistake it for a real cake and ask for its location. Nevertheless, Cake does show that there is indeed a cake and points in its direction. \n\nGiven Cake always pronounces 'cake' with a cutified shortened word such as cak' (pronounced 'kek'), it means she did say her name rather than state she noticed a cake. The gnomes are suprisingly absent during their arrival due to their very shy nature and likely desire to let Serafimz intially acustomise themselves in the meadow.",
+        "plot": "The episode depicts the iconic arrival of titular Serafimz characters. They materialise in their eggs and pop out introducing themselves. A pun is played on Cake's name when she announces it, making Bun mistake it for a real cake and ask for its location. Nevertheless, Cake does show that there is indeed a cake and points in its direction. \n\nGiven Cake always pronounces 'cake' with a cutified shortened word such as cak' (pronounced 'kek'), it means she did say her name rather than state she noticed a cake. The gnomes are surprisingly absent during their arrival due to their very shy nature and likely desire to let Serafimz initially accustomize themselves in the meadow.",
         "notableObjects": ["Fluff's egg", "Bun's Egg", "Cake's egg"],
         "behindTheScenes": "This is the episode that introduced the main trio to the world. It was drawn in GIMP software. While it did not explain the origin of the birthday cake, it was established that Gnomes made it behind the scenes. Later a prologue was drawn to correct this before the series was published online."
     },
@@ -557,6 +573,6 @@
         "characters": ["Beardy", "Mittens", "Tinkerhat"],
         "plot": "The story opens with a narration that states how Gnomes wondered if their world was perfect, given that they already live carefree lives. It depicts Beardy sweeping leaves along the road that leads out of the Gnome Village. Following panels display two more gnomes, Mittens in his bakery and Tinkerhat in his workshop, while narration continues. The comic ends with a reveal that their very question was already answered by a higher power (The Primordial), who introduced 3 eggs to the realm. \n\nMeaning that Gnomes were right to feel something was missing, and the solution will arrive via new beings whose nature brings the missing feature. That being playful, cuteness and fun.",
         "notableObjects": ["3D Printer", "SuperBike", "Fluff's egg", "Bun's Egg", "Cake's egg"],
-        "behindTheScenes": "This episode was drawn after episodes 2-20 & 21 to serve as the prologue for the series. It is also the first episode to be drawn in Krita software. It introduced the gnomes and the locations in their village, while their concepts were already long established in the comic behind the scenes. \n\nWhile original episodes were drawn in 2023, this one was made in 2026 after a haitus when the creator finally decided to publish the comic."
+        "behindTheScenes": "This episode was drawn after episodes 2-20 & 21 to serve as the prologue for the series. It is also the first episode to be drawn in Krita software. It introduced the gnomes and the locations in their village, while their concepts were already long established in the comic behind the scenes. \n\nWhile original episodes were drawn in 2023, this one was made in 2026 after a hiatus when the creator finally decided to publish the comic."
     }
 }
