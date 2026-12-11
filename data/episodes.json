@@ -1,4 +1,20 @@
 {
+         "037": {
+            "title": "The Rematch",
+            "image": "assets/037_1.webp",
+            "info": {
+                "season": 2,
+                "panels": 1,
+                "location": ["The Meadow", "Gnome Village"],
+                "previous": "036",
+                "next": null
+            },
+            "intro": "The Snow Season returns and the gang is up for some new shenanigans.",
+            "characters": ["Waffle", "Bun", "Fluff", "Cake", "Beardy", "Tinkerhat"],
+            "plot": "Snow season has arrived and the celestimals are out and in gear. Bun mentions how Waffle is all fluffy now and Fluff explains that raptors get fluffy during the Snow Season. She suggests that they visit the gnomes to have some fun. Later Beardy is seen on the window of his house observing some snowballs hitting the side of his wall. He looks into the distance barely missing the group hiding behind the snow hill. He states that the time for a new snow war is here. Later Fluff is narrating the battle as Waffle is turning the odds in their side this time. He is seen deflecting snowballs with his tail, hitting Tinkerhat with one behind Fluff, and finally jumping out of hiding to suprise Beardy.",
+            "notableObjects": ["Cake's hat"],
+            "behindTheScenes": "Beardy and Tinkerhat make their first appearance in the second season, in which Beardy is given a slight redesign."
+        },
          "036": {
             "title": "Jurassic Kitchen",
             "image": "assets/036_1.webp",
@@ -7,7 +23,7 @@
                 "panels": 1,
                 "location": ["The Bakery"],
                 "previous": "035",
-                "next": null
+                "next": "037"
             },
             "intro": "A dangerous scene is ongoing. A raptor is loose in the kitchen. Can the heroes escape?",
             "characters": ["Waffle", "Bun", "Fluff", "Cake"],
