@@ -1,4 +1,20 @@
 {
+          "038": {
+            "title": "Climbing Time",
+            "image": "assets/038_1.webp",
+            "info": {
+                "season": 2,
+                "panels": 1,
+                "location": ["Mt. Nevermore", "Lower Slopes of Nevermore", "Base of Nevermore"],
+                "previous": "037",
+                "next": null
+            },
+            "intro": "The Celestimals got so high after climbing all day. And yet still they are only on the lower slopes. Such a nice view. But what is the best way down?",
+            "characters": ["Waffle", "Bun", "Fluff", "Cake"],
+            "plot": "Aftering climbing on Mt.Nevermore for the most of the day the time has come to go down. Cake allready has the Mothership ready. A giant multi person snow tube. Quite a classy way to descend the mountain. And a fun descent it was. Though the gang is eager for more so Cake suggests they can use the gnome lift to go up again. She hooks the Mothership to the lift and they ride upwards too. Such class.",
+            "notableObjects": ["Cake's hat", "The Mothership", "Gnome lift"],
+            "behindTheScenes": "Having the gnome lift available later made me wonder why they did not use it right away. I suppose the challenge was to climb without cheating so thus that was mentioned by Cake. Had to edit the final version to close such a pesky loophole."
+        },
          "037": {
             "title": "The Rematch",
             "image": "assets/037_1.webp",
@@ -7,7 +23,7 @@
                 "panels": 1,
                 "location": ["The Meadow", "Gnome Village"],
                 "previous": "036",
-                "next": null
+                "next": "038"
             },
             "intro": "The Snow Season returns and the gang is up for some new shenanigans.",
             "characters": ["Waffle", "Bun", "Fluff", "Cake", "Beardy", "Tinkerhat"],
