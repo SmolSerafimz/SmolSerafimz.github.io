@@ -1,4 +1,20 @@
 {
+          "039": {
+            "title": "Holidays",
+            "image": "assets/039_1.webp",
+            "info": {
+                "season": 2,
+                "panels": 1,
+                "location": ["Tree House"],
+                "previous": "038",
+                "next": null
+            },
+            "intro": "Bun found something again. It's a shiny moon! It must be a decoration, Bun will put it to good use!",
+            "characters": ["Waffle", "Bun", "Fluff", "Cake", "Plank", "Beardy", "Tinkerhat", "Mittens", "Shrooms"],
+            "plot": "At Christmas time the Serafimz are at home having fun with their favorite activities. Bun reports finding something cool outside. Fluffs says it looks like an ornament. So Bun decides to place it up as a good luck charm. Shortly after visitors arrive and bring a lot more of those decorations along a giant tree. The gnomes join Celestimals in a big holiday decoration while also bringing gifts.",
+            "notableObjects": ["Gnometec mini"],
+            "behindTheScenes": "Had to rush this one to make it on time. Fun fact, the Gnometec mini has a my old game maker game Snowcatcher on it!"
+        },
           "038": {
             "title": "Climbing Time",
             "image": "assets/038_1.webp",
@@ -7,7 +23,7 @@
                 "panels": 1,
                 "location": ["Mt. Nevermore", "Lower Slopes of Nevermore", "Base of Nevermore"],
                 "previous": "037",
-                "next": null
+                "next": "039"
             },
             "intro": "The Celestimals got so high after climbing all day. And yet still they are only on the lower slopes. Such a nice view. But what is the best way down?",
             "characters": ["Waffle", "Bun", "Fluff", "Cake"],
