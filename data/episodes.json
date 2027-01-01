@@ -1,4 +1,20 @@
 {
+          "040": {
+            "title": "Questions",
+            "image": "assets/040_1.webp",
+            "info": {
+                "season": 2,
+                "panels": 1,
+                "location": ["The Meadow"],
+                "previous": "039",
+                "next": null
+            },
+            "intro": "The Celestimals ponder about mt. Nevermore. Fluff has a theory. Cake likes to add to it.",
+            "characters": ["Bun", "Fluff", "Cake"],
+            "plot": "The trio is looking towards mt. Nevermore and wondering what is on top. Fluff states Santa. Cake enhances her idea with werewolves.",
+            "notableObjects": [],
+            "behindTheScenes": "Added a background for the mid panel even though it's not really needed, but I think it might distract from the expressions though."
+        },
           "039": {
             "title": "Holidays",
             "image": "assets/039_1.webp",
@@ -7,7 +23,7 @@
                 "panels": 1,
                 "location": ["Tree House"],
                 "previous": "038",
-                "next": null
+                "next": "040"
             },
             "intro": "Bun found something again. It's a shiny moon! It must be a decoration, Bun will put it to good use!",
             "characters": ["Waffle", "Bun", "Fluff", "Cake", "Plank", "Beardy", "Tinkerhat", "Mittens", "Shrooms"],
